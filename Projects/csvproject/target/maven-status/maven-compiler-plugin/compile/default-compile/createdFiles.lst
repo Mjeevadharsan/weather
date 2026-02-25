@@ -1,0 +1,7 @@
+com\weatherapp\service\WeatherDataService.class
+com\weatherapp\controller\WeatherController.class
+com\weatherapp\model\WeatherData.class
+com\weatherapp\config\DataLoader.class
+com\weatherapp\repository\WeatherDataRepository.class
+com\weatherapp\service\CsvProcessorService.class
+com\weatherapp\WeatherDataApplication.class
